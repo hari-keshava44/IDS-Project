@@ -1,0 +1,19 @@
+Dataset: UNSW-NB15
+Test Accuracy: 0.8057
+
+                precision    recall  f1-score   support
+
+      Analysis       0.05      0.02      0.03      2000
+      Backdoor       0.05      0.04      0.04      1746
+           DoS       0.32      0.18      0.23     12264
+      Exploits       0.66      0.68      0.67     33393
+       Fuzzers       0.63      0.78      0.70     18184
+       Generic       0.99      0.98      0.99     40000
+        Normal       1.00      1.00      1.00     56000
+Reconnaissance       0.51      0.65      0.57     10491
+     Shellcode       0.56      0.04      0.07      1133
+         Worms       1.00      0.01      0.02       130
+
+      accuracy                           0.81    175341
+     macro avg       0.58      0.44      0.43    175341
+  weighted avg       0.79      0.81      0.80    175341
